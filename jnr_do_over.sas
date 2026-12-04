@@ -15,7 +15,7 @@
 
    %let rc=%sysfunc(dosubl(
      data work._null_ %str(;)
-        length codex $32756 %str(;)
+        length code codex $32756 %str(;)
         codex='' %str(;)
         do i=1 to &&&arraynamea.n %str(;)
           code=tranwrd("&code","?",symget(cats("&arraynamea",i))) %str(;)
