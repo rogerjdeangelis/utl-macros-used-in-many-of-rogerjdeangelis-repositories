@@ -1,7 +1,7 @@
 %macro jnr_do_over(
     arrayName=nams vals
    ,code=%str(x="?";y="#";output;)
-   ,between=','
+   ,between=' '
    )/des="Dynamic code iterating over macro code fragments";
 
    %if %sysfunc(countw(&arrayName))=2 %then %do;
