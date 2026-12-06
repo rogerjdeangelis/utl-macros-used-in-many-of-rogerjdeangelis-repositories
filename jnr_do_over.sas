@@ -18,7 +18,7 @@
         length code codex $32756 %str(;)
         codex='' %str(;)
         do i=1 to &&&arraynamea.n %str(;)
-          code=tranwrd("&code","?",symget(cats("&arraynamea",i))) %str(;)
+          code=tranwrd(%qquote(&code),"?",symget(cats("&arraynamea",i))) %str(;)
           code=tranwrd(code,"#",symget(cats("&arraynameb",i))) %str(;)
           codex=cats(codex,code) %str(;)
           if i ne &&&arraynamea.n then codex=cats(codex,&between) %str(;)
